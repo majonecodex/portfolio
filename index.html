@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aarun Pong's software development portfolio, featuring enterprise web applications, full-stack systems, applied software builds, and IT experience.">
+    <meta name="theme-color" content="#0F1E36">
+    <title>Aarun Pong | Software Development Portfolio</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aarun Pong | Software Development Portfolio">
+    <meta property="og:description" content="Enterprise web applications, full-stack systems, and applied software builds.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Deferred scripts preserve execution order without blocking rendering. -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Lightweight animated texture; the main background pattern is defined in CSS. -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <header id="header" class="site-header">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="#hero" class="logo" aria-label="Aarun Pong, back to top">Aarun.pong()</a>
+
+            <button class="hamburger" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+
+            <ul id="primary-navigation" class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- EDIT HERO: Customize your headline, availability, and introduction here. -->
+        <section id="hero" class="hero-section" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-badge"><span class="status-dot" aria-hidden="true"></span>Open to Software Development &amp; IT Opportunities</p>
+                    <h1 id="hero-title" class="hero-title">
+                        Hi, I'm <span class="highlight">Aarun Pong</span>.<br>
+                        I build dependable software end to end.
+                    </h1>
+                    <p class="hero-description">
+                        Software developer focused on enterprise web applications, full-stack dashboards, and applied systems, with hands-on work across C#, Angular, Python, Rust, and PostgreSQL.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">Explore Projects <span aria-hidden="true">↗</span></a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                    <p class="hero-note"><span aria-hidden="true">~/portfolio $</span> Enterprise web · Full-stack systems · Applied software builds</p>
+                    <div class="songket-strip" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">01 // Profile</p>
+                    <h2 id="about-title" class="section-title">About Me</h2>
+                    <p class="section-intro">Building dependable enterprise workflows, full-stack interfaces, and applied systems.</p>
+                </div>
+
+                <div class="about-grid" data-reveal-group>
+                    <!-- EDIT ABOUT: Revise your education and professional summary here. -->
+                    <article class="about-text content-card reveal-item">
+                        <div class="card-heading">
+                            <p class="card-eyebrow">Software development focus</p>
+                            <h3>Enterprise workflows, full-stack interfaces, and applied systems.</h3>
+                        </div>
+                        <p>
+                            I am a Bachelor of Information Technology (Honours) student at UNITAR International University with a software development focus. My current work centers on enterprise web applications, debugging and improving eBOM and eForm workflows, and building dependable data-driven systems.
+                        </p>
+                        <p>
+                            In practice, that means C#, ASP.NET Core MVC, Entity Framework Core, PostgreSQL, JavaScript, and Form.io for workflow applications; Angular/TypeScript dashboards, Python/OpenCV/YOLO monitoring, and Rust/Leptos/WebAssembly interfaces for applied builds; and Docker-based lab environments and workflow automation to keep delivery reproducible.
+                        </p>
+
+                        <!-- EDIT STATS: Change the visible value and data-target together. data-decimals and data-suffix are optional. -->
+                        <div class="about-stats" aria-label="Profile statistics">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="3" data-suffix="+">3+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="8" data-suffix="+">8+</span>
+                                <span class="stat-label">Core Technologies</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="3">3</span>
+                                <span class="stat-label">Featured Projects</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- EDIT PROFILE: Update details below and keep the block valid JSON. -->
+                    <article class="about-card terminal-card reveal-item">
+                        <div class="terminal-header">
+                            <span class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                            <span class="terminal-title">profile.json</span>
+                            <span class="terminal-status">read only</span>
+                        </div>
+                        <div class="terminal-body">
+<pre><code>{
+  "name": "Aarun Pong",
+  "role": "Software Developer",
+  "location": "Bukit Mertajam, Penang",
+  "education": "BIT (Hons), UNITAR",
+  "focus": [
+    "Enterprise Web Applications",
+    "Full-Stack Systems",
+    "Applied Software Builds"
+  ]
+}</code></pre>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section bg-alt" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">02 // Toolbox</p>
+                    <h2 id="skills-title" class="section-title">Technical Stack</h2>
+                    <p class="section-intro">Languages, frameworks, data platforms, and infrastructure used to build end-to-end solutions.</p>
+                </div>
+
+                <!-- EDIT SKILLS: Add, remove, or recategorize skill tags here. -->
+                <div class="skills-grid" data-reveal-group>
+                    <article class="skill-category content-card reveal-item">
+                        <div class="card-topline">
+                            <span class="card-number" aria-hidden="true">01</span>
+                            <h3>Programming &amp; Frameworks</h3>
+                        </div>
+                        <ul class="tag-cloud" aria-label="Programming and frameworks">
+                            <li class="skill-tag">C#</li>
+                            <li class="skill-tag">ASP.NET Core MVC</li>
+                            <li class="skill-tag">Entity Framework Core</li>
+                            <li class="skill-tag">JavaScript</li>
+                            <li class="skill-tag">Form.io</li>
+                            <li class="skill-tag">Angular / TypeScript</li>
+                            <li class="skill-tag">Python</li>
+                            <li class="skill-tag">Rust / Leptos</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-category content-card reveal-item">
+                        <div class="card-topline">
+                            <span class="card-number" aria-hidden="true">02</span>
+                            <h3>Databases &amp; Architecture</h3>
+                        </div>
+                        <ul class="tag-cloud" aria-label="Databases and architecture">
+                            <li class="skill-tag">PostgreSQL</li>
+                            <li class="skill-tag">MySQL</li>
+                            <li class="skill-tag">MS SQL</li>
+                            <li class="skill-tag">Oracle SQL</li>
+                            <li class="skill-tag">Schema Design</li>
+                            <li class="skill-tag">Migrations</li>
+                            <li class="skill-tag">Relational Modeling</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-category content-card reveal-item">
+                        <div class="card-topline">
+                            <span class="card-number" aria-hidden="true">03</span>
+                            <h3>Systems &amp; Applied Builds</h3>
+                        </div>
+                        <ul class="tag-cloud" aria-label="Systems and applied software builds">
+                            <li class="skill-tag">Docker</li>
+                            <li class="skill-tag">Workflow Automation</li>
+                            <li class="skill-tag">OpenCV / YOLO</li>
+                            <li class="skill-tag">WebAssembly</li>
+                            <li class="skill-tag">Debian / Ubuntu</li>
+                            <li class="skill-tag">Windows</li>
+                            <li class="skill-tag">LAN / WAN</li>
+                            <li class="skill-tag">WireGuard VPN</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">03 // Selected Work</p>
+                    <h2 id="projects-title" class="section-title">Featured Projects</h2>
+                    <p class="section-intro">Practical applications shaped around data integrity, useful workflows, and maintainable implementation.</p>
+                </div>
+
+                <div class="projects-grid" data-reveal-group>
+                    <!-- EDIT PROJECT 1: Customize the summary, technologies, and link below. -->
+                    <article class="project-card reveal-item">
+                        <div class="project-pattern" aria-hidden="true"></div>
+                        <div class="project-body">
+                            <p class="project-badge">Enterprise Web &amp; Workflow</p>
+                            <h3>eBOM &amp; eForm Workflow Applications</h3>
+                            <p>
+                                Enterprise web applications and debugging across structured eBOM and eForm workflows. Built with ASP.NET Core MVC, Entity Framework Core, PostgreSQL, and Form.io, with Docker-based lab environments supporting reproducible testing and workflow automation.
+                            </p>
+                            <ul class="project-tags" aria-label="Project technologies">
+                                <li>C#</li>
+                                <li>ASP.NET Core MVC</li>
+                                <li>Entity Framework Core</li>
+                                <li>PostgreSQL</li>
+                                <li>Form.io</li>
+                                <li>Docker</li>
+                            </ul>
+                            <div class="project-links">
+                                <!-- Replace this working email action with your verified repository or live-demo URL when available. -->
+                                <a href="mailto:jasondre96@gmail.com?subject=eBOM%20%26%20eForm%20Workflow%20Applications" class="project-link" aria-label="Email Aarun about the eBOM and eForm workflow applications">Request project details <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- EDIT PROJECT 2: Customize the summary, technologies, and link below. -->
+                    <article class="project-card reveal-item">
+                        <div class="project-pattern" aria-hidden="true"></div>
+                        <div class="project-body">
+                            <p class="project-badge">Computer Vision &amp; Dashboards</p>
+                            <h3>Production Monitoring with Computer Vision</h3>
+                            <p>
+                                Applied monitoring solution combining Python, OpenCV, and YOLO with Angular/TypeScript dashboards. Captures operational signals, surfaces them through clear visual interfaces, and supports workflow decisions with reliable web and database integration.
+                            </p>
+                            <ul class="project-tags" aria-label="Project technologies">
+                                <li>Python</li>
+                                <li>OpenCV</li>
+                                <li>YOLO</li>
+                                <li>Angular</li>
+                                <li>TypeScript</li>
+                                <li>PostgreSQL</li>
+                            </ul>
+                            <div class="project-links">
+                                <!-- Replace this working email action with your verified repository or live-demo URL when available. -->
+                                <a href="mailto:jasondre96@gmail.com?subject=Computer%20Vision%20Production%20Monitoring" class="project-link" aria-label="Email Aarun about the computer vision production monitoring project">Request project details <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- EDIT PROJECT 3: Customize the summary, technologies, and link below. -->
+                    <article class="project-card reveal-item">
+                        <div class="project-pattern" aria-hidden="true"></div>
+                        <div class="project-body">
+                            <p class="project-badge">Rust · Leptos · WebAssembly</p>
+                            <h3>WebAssembly Interface with Rust/Leptos</h3>
+                            <p>
+                                Responsive interface built with Rust, Leptos, and WebAssembly, designed to pair modern front-end interactivity with dependable web and database integration behind the scenes.
+                            </p>
+                            <ul class="project-tags" aria-label="Project technologies">
+                                <li>Rust</li>
+                                <li>Leptos</li>
+                                <li>WebAssembly</li>
+                                <li>TypeScript</li>
+                                <li>Web APIs</li>
+                                <li>SQL</li>
+                            </ul>
+                            <div class="project-links">
+                                <!-- Replace this working email action with your verified repository or live-demo URL when available. -->
+                                <a href="mailto:jasondre96@gmail.com?subject=Rust%20Leptos%20WebAssembly%20Interface" class="project-link" aria-label="Email Aarun about the Rust, Leptos, and WebAssembly interface project">Request project details <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section bg-alt" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">04 // Experience</p>
+                    <h2 id="experience-title" class="section-title">Professional Experience</h2>
+                    <p class="section-intro">Software development, technical support, systems maintenance, and practical problem-solving.</p>
+                </div>
+
+                <!-- EDIT EXPERIENCE: Update roles, metadata, and accomplishments here. -->
+                <div class="timeline" data-reveal-group>
+                    <!-- EDIT CURRENT EXPERIENCE: Replace this role and details when needed. -->
+                    <article class="timeline-item reveal-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="timeline-content">
+                            <p class="timeline-meta">Software Development · Enterprise Web Systems</p>
+                            <h3>Software Developer</h3>
+                            <h4>Enterprise Web Applications</h4>
+                            <ul>
+                                <li>Develop and debug enterprise web applications, including eBOM and eForm workflows, using C#, ASP.NET Core MVC, and Entity Framework Core.</li>
+                                <li>Build and maintain PostgreSQL-backed data flows, JavaScript interactions, and Form.io-driven forms.</li>
+                                <li>Use Docker-based lab environments and workflow automation to keep testing and delivery reproducible.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="timeline-content">
+                            <p class="timeline-meta">Apr 2021 – Dec 2023</p>
+                            <h3>IT Sales Technician</h3>
+                            <h4>Ultra-X (IT Products &amp; Services)</h4>
+                            <ul>
+                                <li>Optimized hardware configurations and ran diagnostics on desktops, laptops, and peripherals to maximize uptime.</li>
+                                <li>Administered LAN/WAN infrastructure, maintaining reliable connectivity and system performance.</li>
+                                <li>Executed scheduled backups and validated data-integrity protocols for business continuity.</li>
+                                <li>Managed the website lifecycle, tracked inventory, and improved service visibility through digital campaigns.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="timeline-content">
+                            <p class="timeline-meta">IT Support · Digital Marketing</p>
+                            <h3>IT &amp; Marketing Intern</h3>
+                            <h4>New Bob Realty</h4>
+                            <ul>
+                                <li>Managed corporate social media channels and produced marketing templates and promotional video content.</li>
+                                <li>Provided IT helpdesk support across branch operations, troubleshooting hardware and software issues for staff.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+            <div class="container contact-container">
+                <div class="section-heading">
+                    <p class="section-kicker">05 // Contact</p>
+                    <h2 id="contact-title" class="section-title">Let's Connect</h2>
+                    <p class="section-intro contact-subtitle">
+                        I'm open to software development, full-stack, and IT opportunities. Reach out to discuss a role, a project, or a technical challenge.
+                    </p>
+                </div>
+
+                <!-- EDIT CONTACT: Update details here and in the project email links above. -->
+                <div class="contact-card-box">
+                    <div class="contact-card-header">
+                        <span>contact_details.txt</span>
+                        <span class="contact-availability"><span class="status-dot" aria-hidden="true"></span>Available to connect</span>
+                    </div>
+                    <div class="contact-card-body">
+                        <a href="mailto:jasondre96@gmail.com" class="contact-link-item">
+                            <span class="contact-icon" aria-hidden="true">MAIL</span>
+                            <span>jasondre96@gmail.com</span>
+                        </a>
+                        <a href="tel:+60194693829" class="contact-link-item">
+                            <span class="contact-icon" aria-hidden="true">TEL</span>
+                            <span>019-469 3829</span>
+                        </a>
+                        <p class="contact-link-item">
+                            <span class="contact-icon" aria-hidden="true">LOC</span>
+                            <span>Bukit Mertajam, Pulau Pinang</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year">2026</span> Aarun Pong. Built with HTML, CSS, JavaScript, and Anime.js.</p>
+        </div>
+    </footer>
+</body>
+</html>

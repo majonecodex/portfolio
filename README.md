@@ -71,7 +71,7 @@ The SEO basics are already wired up: `robots.txt`, `sitemap.xml`, a canonical UR
 
 1. Go to [Google Search Console](https://search.google.com/search-console)
 2. **Add property → URL prefix** → enter your live URL, e.g. `https://aarunpong.vercel.app`
-3. Verify ownership — easiest method is the **HTML tag** option; copy the meta tag it gives you and paste it into `<head>` in `index.html`, then commit and push before clicking Verify.
+3. Verify ownership — easiest method is the **HTML tag** option; copy the meta tag it gives you and paste it into `<head>` in `index.html`, then commit and push before clicking Verify. **Do not use the DNS/Domain-property method** — you don't control `vercel.app` DNS, so TXT-record verification cannot work on a Vercel subdomain.
 4. Once verified: **Sitemaps → submit `sitemap.xml`**, then **URL Inspection → paste your homepage URL → "Request indexing"**.
 
 > **If you rename your Vercel domain later:** update the URL in three places — the `<link rel="canonical">` in `index.html`, `sitemap.xml`, and `robots.txt` (all marked with `EDIT SEO` comments).

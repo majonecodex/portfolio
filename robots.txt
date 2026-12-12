@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # EDIT SEO: If you rename your Vercel domain later, update this sitemap URL too.
-Sitemap: https://portfolio-eight-mu-zyvbl18ex5.vercel.app/sitemap.xml
+Sitemap: https://aarunpong.vercel.app/sitemap.xml

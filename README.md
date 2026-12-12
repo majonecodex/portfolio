@@ -70,7 +70,7 @@ npx vercel --prod
 The SEO basics are already wired up: `robots.txt`, `sitemap.xml`, a canonical URL tag, and Person structured data (JSON-LD) in `index.html`. To get indexed quickly:
 
 1. Go to [Google Search Console](https://search.google.com/search-console)
-2. **Add property → URL prefix** → enter your live URL, e.g. `https://portfolio-eight-mu-zyvbl18ex5.vercel.app`
+2. **Add property → URL prefix** → enter your live URL, e.g. `https://aarunpong.vercel.app`
 3. Verify ownership — easiest method is the **HTML tag** option; copy the meta tag it gives you and paste it into `<head>` in `index.html`, then commit and push before clicking Verify.
 4. Once verified: **Sitemaps → submit `sitemap.xml`**, then **URL Inspection → paste your homepage URL → "Request indexing"**.
 
